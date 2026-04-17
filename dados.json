@@ -1,0 +1,18 @@
+[
+    {
+        "descricao": "Mercado",
+        "valor": 150.0
+    },
+    {
+        "descricao": "Alugu\u00e9l",
+        "valor": 150.0
+    },
+    {
+        "descricao": "Suplementa\u00e7\u00e3o",
+        "valor": 250.0
+    },
+    {
+        "descricao": "Uber",
+        "valor": 15.0
+    }
+]
